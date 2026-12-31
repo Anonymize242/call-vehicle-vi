@@ -1,0 +1,6 @@
+id = "call-vehicle"
+dll = "viper_call_vehicle.dll"
+name = "Call Vehicle"
+description = "Have your own vehicles brought to you, or any vehicle in the game put next to you."
+license = "GPL-3.0-or-later"
+abi = 2
